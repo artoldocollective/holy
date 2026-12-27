@@ -2,7 +2,7 @@
 window.__CINEMA__ = {
   "version": 1,
   "title": "Hermetic Biennale 2026",
-  "createdAt": "2026-12-27T20:24:30.523Z",
+  "createdAt": "2026-12-27T20:55:16.311Z",
   "cinema": {
     "name": "Hermetic Biennale 2026",
     "description": "In loving memory of Maria (1954-2026)",
@@ -95,7 +95,7 @@ window.__CINEMA__ = {
     },
     {
       "id": "w_e2ff696a402388_1a2b9091116",
-      "title": "Rafe Conn",
+      "title": "The Book of Gates",
       "artist": "Rafe Conn",
       "year": "2026",
       "description": "What happens to Ra the Sun God during the night? Rafe Conn uses the beautifully illustrated Ancient Egyptian funerary text, 'The Book of Gates' to frame a travelogue through the sites, stories and people of Egypt, Ancient and Modern.",
