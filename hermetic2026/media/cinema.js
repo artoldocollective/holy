@@ -2,7 +2,7 @@
 window.__CINEMA__ = {
   "version": 1,
   "title": "Hermetic Biennale 2026",
-  "createdAt": "2026-12-27T20:55:16.311Z",
+  "createdAt": "2026-12-27T21:04:52.815Z",
   "cinema": {
     "name": "Hermetic Biennale 2026",
     "description": "In loving memory of Maria (1954-2026)",
@@ -235,7 +235,7 @@ window.__CINEMA__ = {
     },
     {
       "id": "w_e8242d60d4a28_1a2b91541b6",
-      "title": "Acéphale Intelligence",
+      "title": "Acephale Intelligence",
       "artist": "Artoldo",
       "year": "2026",
       "description": "Becoming Bataille: Become the Head of a Headless Revolution — Acéphale Intelligence is a playable social media universe set in 1930s Paris, built from game theory, reconstructed intellectual characters, platform parody, sacred sociology, and deliberately unstable alternate-reality fiction.",
